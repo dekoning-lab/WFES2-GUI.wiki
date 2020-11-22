@@ -1,5 +1,3 @@
-# WFES - Wright-Fisher Exact Solver
-
 ###### Ivan Krukov, Jason de Koning, Bianca de Sanctis
 
 ## 1. Wright-Fisher Exact Solver
